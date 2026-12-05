@@ -1,6 +1,6 @@
 ---
 name: "Animated Short Film Studio — Claude, Muse AI, ChatGPT, Gemini & Antigravity"
-description: "Buat film animasi pendek 9:16 gaya stickman 2D / Melek Ilmu dari ide mentah sampai MP4: kunci durasi-bahasa-rasio, character sheet multi-sudut + ekspresi, story bible satu dokumen, keyframe + match-cut struktural, shot plan 7 bagian, VO TTS Indonesia (50–60% durasi + jeda hening), rakit ffmpeg. Diadaptasi dari skill Muse Animated Short Film (MIT, sonlovinbot) ke format vertikal 9:16 gaya stickman: Bahasa Indonesia, gambar digambar dengan kode — tanpa janji fitur generate video Muse yang sedang diblokir wilayah."
+description: "Buat film animasi pendek 9:16 gaya stickman 2D edukasi dari ide mentah sampai MP4: kunci durasi-bahasa-rasio, character sheet multi-sudut + ekspresi, story bible satu dokumen, keyframe + match-cut struktural, shot plan 7 bagian, VO TTS Indonesia (50–60% durasi + jeda hening), rakit ffmpeg. Diadaptasi dari skill Muse Animated Short Film (MIT, sonlovinbot) ke format vertikal 9:16 gaya stickman: Bahasa Indonesia, gambar digambar dengan kode — tanpa janji fitur generate video Muse yang sedang diblokir wilayah."
 ---
 
 # Animated Short Film Studio — Claude, Muse AI, ChatGPT, Gemini & Antigravity
@@ -10,7 +10,7 @@ kerja yang sama seperti membuat satu film sungguhan: kunci dulu, gambar tokohnya
 tulis kitab ceritanya, kunci gambar kuncinya, baru produksi. Diadaptasi dari
 skill "Muse Animated Short Film" (sonlovinbot-team, lisensi MIT — lihat §7
 untuk asal-usul dan kredit) ke format vertikal 9:16 gaya stickman: Bahasa
-Indonesia, gaya stickman 2D datar / Melek Ilmu, gambar digambar dengan kode
+Indonesia, gaya stickman 2D datar edukasi, gambar digambar dengan kode
 (Python + PIL/ffmpeg), narasi TTS Indonesia.
 
 Skill ini BARU dan TERPISAH: bukan bagian dari skill video, skill horor,
@@ -26,7 +26,7 @@ atau skill stickman lainnya. Jangan mencampur isinya ke skill lain.
   (Python + PIL, mengikuti CATATAN-TEKNIS.md) — tanpa generator gambar AI.
 - **Bahasa:** narasi + dialog Bahasa Indonesia. Subtitle satu baris, kata kunci
   diwarnai kuning/amber.
-- **Gaya visual:** stickman 2D datar khas Melek Ilmu — garis bersih, warna cerah
+- **Gaya visual:** stickman 2D datar khas edukasi — garis bersih, warna cerah
   kontras tinggi, latar sederhana yang tidak berebut perhatian dengan tokoh.
   Tokoh manusia = stickman; benda dan tempat digambar datar 2D; TIDAK ada
   tokoh 3D di sini (itu wilayah skill Claude).
